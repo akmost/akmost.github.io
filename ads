@@ -1,0 +1,3 @@
+{
+  "showads": true
+}
